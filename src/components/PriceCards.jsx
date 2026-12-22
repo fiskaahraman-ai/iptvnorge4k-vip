@@ -32,7 +32,7 @@ export default function PriceCards({ initial = 1 }) {
               <p className="nq-plan-price"><strong>{kr(price)}</strong> <span>for {p.name}</span></p>
               <p className="nq-plan-month">Det blir ca. {perMonth(price, p.months)} i måneden</p>
               <ul className="nq-list nq-list--check">{feats(screens).map((f) => <li key={f}>{f}</li>)}</ul>
-              <a className={p.featured ? 'nq-cta' : 'nq-cta nq-cta--line'} href={waLink(`${wa.order}${p.name}, ${screens} ${screens === 1 ? 'skjerm' : 'skjermer'}.`)} target="_blank" rel="noopener noreferrer">Bestill på WhatsApp</a>
+              <a className={p.featured ? 'nq-cta' : 'nq-cta nq-cta--line'} href={waLink(`${wa.order}${p.name}, ${screens} ${screens === 1 ? 'skjerm' : 'skjermer'}.`)} target="_blank" rel="noopener noreferrer" aria-label={`Kom i gang med ${p.name}`}>Kom i gang</a>
             </article>
           );
         })}

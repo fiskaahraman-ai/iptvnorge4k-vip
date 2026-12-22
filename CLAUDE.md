@@ -44,3 +44,12 @@
 - Signature: hero type B video (poster is LCP, video attached after load, off on Save-Data / slow network / reduced motion) + "Hvor går kampen?" SportFinder with React ViewTransition.
 - 39 indexable pages + 3 noindex legal pages; 7 blog posts (owner exception). Link anchors: exact focus keyword used once per target, variants elsewhere (src/lib/content.js).
 - Helper: scripts/docs.mjs regenerates snippets.md and internal-links.md from the build.
+
+## Deployment: Vercel by CLI file upload (owner, Dec 22 2026)
+- **How it was deployed:** with the Vercel token by file upload, NOT through the Git integration. The Vercel GitHub login connection was missing ("add a Login Connection to your GitHub account first").
+- **The Vercel project has no Git link.** A push to GitHub does NOT deploy. The code stays on GitHub as usual.
+- **Every future update:**
+  1. Rebuild and pass all gates.
+  2. Commit and push to GitHub.
+  3. Deploy from the pipeline folder: `node scripts/vercel-deploy.mjs <folder> --files --redeploy` (uploads out/ as a new production deployment; domains and DNS stay as set).
+- **Until when:** keep doing this until the owner reconnects GitHub in Vercel and the project is linked to its repo.
